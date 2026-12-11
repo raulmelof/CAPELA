@@ -11,6 +11,7 @@ require __DIR__ . '/includes/header.php';
         <h1 class="page-title" id="titulo-historia">Nossa História</h1>
         <p>A Capela nasceu no ambiente acadêmico como parte do projeto de curricularização de extensão do IFSP Campus Guarulhos. Formada por estudantes de Engenharia da Computação, nossa equipe se uniu com o propósito de transformar o conhecimento técnico adquirido em sala de aula em soluções reais e acessíveis para a comunidade.</p>
         <p>Com uma base sólida que abrange desenvolvimento de software, infraestrutura em nuvem, análise de dados e sistemas embarcados, atuamos como uma ponte entre a academia e o mercado. Nosso compromisso é democratizar o acesso à tecnologia e apoiar o crescimento de organizações e indivíduos através da excelência técnica e da colaboração.</p>
+        <p>Nossa principal parceria começou em 1º de outubro de 2025, quando a equipe conduziu uma formação de 8 horas para 10 professores durante a Expotech, com p5.js e Google Colab. Dessa experiência nasceu o projeto com a <a href="demandante.php">Unidade Regional de Ensino Guarulhos Sul</a>: em 2026 e 2027, a CAPELA conduz uma formação continuada para professores de Tecnologia e Inovação e de Programação da rede estadual, com guias de apoio e, a partir de 2027, videoaulas e plantões de dúvidas. <a class="link-arrow" href="acoes.php">Conheça as ações →</a></p>
     </section>
 
     <section class="glass-panel" aria-labelledby="titulo-ajuda">

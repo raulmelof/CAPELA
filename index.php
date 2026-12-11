@@ -3,6 +3,9 @@ $pagina = 'inicio';
 $titulo = 'Início';
 $descricao = 'CAPELA: startup acadêmica de Engenharia da Computação do IFSP Câmpus Guarulhos. Consultoria, capacitação e formação de professores da rede estadual em programação.';
 $equipe = require __DIR__ . '/includes/dados_equipe.php';
+require_once __DIR__ . '/includes/config.php';
+require_once __DIR__ . '/includes/materiais.php';
+$statsMateriais = materiais_estatisticas();
 require __DIR__ . '/includes/header.php';
 ?>
 
@@ -13,6 +16,10 @@ require __DIR__ . '/includes/header.php';
                 <img src="img/logo-capela-sm.png" alt="Logotipo da CAPELA" class="hero-logo" width="130" height="130">
                 <h1>CAPELA</h1>
                 <p class="hero-sub">Engenharia da Computação | Consultoria &amp; Ensino</p>
+                <div class="btn-row">
+                    <a class="btn btn-primary" href="contato.php">Fale com a gente</a>
+                    <a class="btn btn-ghost" href="sobre.php">Nossa história</a>
+                </div>
             </div>
 
             <div class="hero-image-block">
@@ -48,6 +55,8 @@ require __DIR__ . '/includes/header.php';
     <div class="container">
         <div class="section-head">
             <h2>Ações de Extensão</h2>
+            <p>A CAPELA atua em quatro frentes. Hoje, a principal delas é a formação continuada de professores de Tecnologia e Inovação e de Programação da rede estadual, em parceria com a Unidade Regional de Ensino Guarulhos Sul.</p>
+            <p class="section-head-link"><a class="link-arrow" href="acoes.php">Veja o que estamos fazendo →</a></p>
         </div>
         <div class="grid-4">
             <a href="sobre.php#consultoria" class="glass-card action-card">
@@ -71,6 +80,34 @@ require __DIR__ . '/includes/header.php';
                 <p>Arquitetura e desenvolvimento de sistemas complexos sob demanda.</p>
             </a>
         </div>
+    </div>
+</section>
+
+<section class="section" id="demandante">
+    <div class="container">
+        <div class="glass-panel teaser">
+            <div>
+                <span class="eyebrow">Nosso demandante</span>
+                <h2>Unidade Regional de Ensino Guarulhos Sul</h2>
+                <p class="text-muted">Órgão regional da Secretaria da Educação do Estado de São Paulo que acompanha as escolas estaduais da região. A parceria começou na formação da Expotech, em 2025, e hoje se dedica a apoiar os professores que ensinam programação com a plataforma Start by Alura.</p>
+            </div>
+            <a class="btn btn-ghost" href="demandante.php">Conheça a parceria →</a>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="material-de-apoio">
+    <div class="container">
+        <div class="section-head">
+            <h2>Material de apoio para professores</h2>
+            <p>Guias gratuitos do 1º e 2º bimestre, do 6º ano do Ensino Fundamental à 3ª série do Ensino Médio, com conceitos explicados com exemplos do dia a dia, atividades resolvidas, plano de aula e roteiro de videoaula.</p>
+        </div>
+        <ul class="material-numeros">
+            <li class="glass-card"><strong><?= (int) $statsMateriais['guias'] ?></strong> guias de apoio</li>
+            <li class="glass-card"><strong><?= (int) $statsMateriais['atividades'] ?></strong> atividades resolvidas</li>
+            <li class="glass-card"><strong><?= (int) $statsMateriais['roteiros'] ?></strong> roteiros de videoaula</li>
+        </ul>
+        <p class="section-cta"><a class="btn btn-primary" href="materiais.php">Ver os materiais</a></p>
     </div>
 </section>
 
