@@ -1917,6 +1917,14 @@ code {
     border: 1px solid var(--glass-border);
 }
 
+/* Logotipo: mostrado inteiro (sem recorte) sobre fundo branco. */
+.demandante-logo img {
+    aspect-ratio: auto;
+    object-fit: contain;
+    background: #fff;
+    padding: clamp(14px, 3vw, 28px);
+}
+
 .imagem-pendente {
     display: grid;
     place-items: center;
