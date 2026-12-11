@@ -8,7 +8,7 @@ $descricao = 'A Unidade Regional de Ensino Guarulhos Sul (SEDUC-SP) é a parceir
 const DEMANDANTE_SITE = 'https://www.educacao.sp.gov.br/ureguarulhossul/';
 const DEMANDANTE_ENDERECO = 'Avenida Emílio Ribas, 940, Gopoúva, Guarulhos – SP, CEP 07020-010';
 
-// Imagem do demandante (sem alunos): img/demandante.jpg (ou .png/.webp).
+// Logotipo do demandante: img/demandante.jpg (ou .png/.webp). Aparece inteiro, sobre fundo branco.
 $imagemDemandante = '';
 foreach (['jpg', 'jpeg', 'png', 'webp'] as $ext) {
     if (is_file(__DIR__ . '/img/demandante.' . $ext)) {
@@ -33,9 +33,9 @@ require __DIR__ . '/includes/header.php';
                 <a class="btn btn-ghost" href="acoes.php">Ver a parceria em ação</a>
             </div>
         </div>
-        <figure class="demandante-imagem">
+        <figure class="demandante-imagem demandante-logo">
             <?php if ($imagemDemandante !== ''): ?>
-                <img src="<?= e($imagemDemandante) ?>" alt="Representante da Unidade Regional de Ensino Guarulhos Sul">
+                <img src="<?= e($imagemDemandante) ?>" alt="Logotipo da Unidade Regional de Ensino Guarulhos Sul">
             <?php else: ?>
                 <div class="imagem-pendente"><?= preencher('imagem institucional, sem alunos') ?></div>
             <?php endif; ?>
