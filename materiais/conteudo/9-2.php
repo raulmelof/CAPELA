@@ -6,7 +6,6 @@ return [
     'ambiente' => 'StartLab (blocos no estilo Scratch, extensão Caneta)',
     'unidade' => 'Referência: curso “Scratch: aventuras geométricas com Recursão”, citado pela Alura como conteúdo do 9º ano.',
     'base' => 'A Alura cita esse curso como parte da trilha do 9º ano (artigo atualizado em abril de 2026). Não foi possível confirmar em fonte pública em qual bimestre de 2026 ele é trabalhado.',
-    'conferir' => 'confirmar no escopo-sequência 2026 a unidade do 2º bimestre do 9º ano',
 
     'visao_geral' => [
         'plataforma' => 'A extensão **Caneta** faz o personagem deixar um rastro por onde passa. Com ela, a turma junta Matemática (ângulos, polígonos, proporção) e programação (repetição, blocos personalizados, recursão).',

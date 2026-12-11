@@ -6,7 +6,6 @@ return [
     'ambiente' => 'Editor on-line do p5.js (editor.p5js.org), VS Code ou o ambiente indicado na plataforma',
     'unidade' => 'Arte interativa com JavaScript e p5.js: laços `for`, funções com parâmetros e aleatoriedade.',
     'base' => 'O Guia de Apoio ao Planejamento Escolar 2025 (SEDUC-SP) coloca o componente Programação na 2ª série e prevê projetos artísticos e jogos em JavaScript; arte interativa com p5.js também foi o tema trabalhado pela CAPELA na formação da Expotech 2025. A unidade exata do 1º bimestre de 2026 não pôde ser confirmada em fonte pública.',
-    'conferir' => 'confirmar no escopo-sequência 2026 a unidade do 1º bimestre da 2ª série',
 
     'visao_geral' => [
         'plataforma' => 'Os alunos já conhecem formas, cores e variáveis. Agora aprendem a repetir instruções com `for` e a criar as próprias funções, duas ferramentas que transformam dezenas de linhas repetidas em poucas linhas organizadas.',

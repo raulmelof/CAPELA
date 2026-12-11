@@ -6,7 +6,6 @@ return [
     'ambiente' => 'StartLab (blocos no estilo Scratch)',
     'unidade' => 'Continuação da trilha de listas do 8º ano: blocos personalizados (“Meus Blocos”), parâmetros e listas usadas em conjunto.',
     'base' => 'Progressão da unidade “Listas: lógica e magia na programação” (1º bimestre de 2025) para procedimentos com parâmetros, conteúdo que aparece na trilha dos Anos Finais (por exemplo, nos cursos de recursão do 9º ano, que dependem de blocos personalizados). A distribuição exata por bimestre em 2026 não pôde ser confirmada.',
-    'conferir' => 'confirmar no escopo-sequência 2026 a unidade e o projeto do 2º bimestre do 8º ano',
 
     'visao_geral' => [
         'plataforma' => 'Os alunos continuam o tema das listas e passam a organizar o código em blocos próprios, criados na categoria **Meus Blocos** do StartLab. O projeto do bimestre reúne listas, contador, variáveis e blocos personalizados em um quiz.',

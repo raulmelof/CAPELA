@@ -6,7 +6,6 @@ return [
     'ambiente' => 'Editor on-line do p5.js (editor.p5js.org) ou o ambiente indicado na plataforma',
     'unidade' => 'Introdução ao ambiente de programação e às primeiras instruções em JavaScript com p5.js.',
     'base' => 'O Guia de Apoio ao Planejamento Escolar 2025 (SEDUC-SP) indica o componente Programação nas 2ª e 3ª séries do Ensino Médio, e a plataforma trabalha JavaScript com p5.js no EM. Este guia parte do primeiro contato com o código, pensando em turmas (ou professores) que começam do zero. A oferta para a 1ª série em 2026 e a sequência exata não puderam ser confirmadas em fonte pública.',
-    'conferir' => 'confirmar no escopo-sequência 2026 se há Programação na 1ª série e qual é a unidade do 1º bimestre',
 
     'visao_geral' => [
         'plataforma' => 'O p5.js é uma biblioteca de JavaScript feita para arte e ensino: com poucas linhas aparece um desenho na tela. Os alunos aprendem a estrutura básica de um programa p5.js e a pensar em coordenadas.',

@@ -1820,6 +1820,50 @@ code {
     text-align: center;
 }
 
+/* Galeria com 5 fotos: a primeira ocupa 2x2 e as outras 4 completam a grade. */
+.galeria-destaque {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+.galeria-destaque figure:first-child {
+    grid-column: span 2;
+    grid-row: span 2;
+}
+
+.galeria-destaque figure:first-child img {
+    height: 100%;
+    aspect-ratio: auto;
+}
+
+.galeria img.foto-esquerda {
+    object-position: 20% 50%;
+}
+
+@media (max-width: 899.98px) {
+    .galeria-destaque {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .galeria-destaque figure:first-child {
+        grid-row: auto;
+    }
+
+    .galeria-destaque figure:first-child img {
+        height: auto;
+        aspect-ratio: 4 / 3;
+    }
+}
+
+@media (max-width: 479.98px) {
+    .galeria-destaque {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria-destaque figure:first-child {
+        grid-column: auto;
+    }
+}
+
 .acoes-cta .btn-row {
     justify-content: center;
 }

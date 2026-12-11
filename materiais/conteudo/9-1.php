@@ -6,7 +6,6 @@ return [
     'ambiente' => 'StartLab (blocos no estilo Scratch)',
     'unidade' => 'Autômatos: criando uma simulação de um robô em Marte',
     'base' => 'Unidade avaliada no 1º bimestre de 2025, segundo comunicado da rede sobre a avaliação da unidade da Start by Alura (2025). A sequência exata de 2026 não pôde ser confirmada em fonte pública.',
-    'conferir' => 'confirmar no escopo-sequência 2026 a unidade do 1º bimestre do 9º ano',
 
     'visao_geral' => [
         'plataforma' => 'Os alunos usam blocos para simular um robô (um “rover”) que explora a superfície de Marte. A novidade do bimestre não é um bloco novo, e sim uma forma de organizar o programa: uma variável guarda o **estado** atual, e regras claras dizem quando trocar de estado.',

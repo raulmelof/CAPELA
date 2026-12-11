@@ -6,7 +6,6 @@ return [
     'ambiente' => 'Google Colab (Python no navegador, sem instalar nada)',
     'unidade' => 'Funções: definição, parâmetros, retorno e reaproveitamento, aplicadas a dados em listas de dicionários.',
     'base' => 'O Guia de Apoio ao Planejamento Escolar 2025 (SEDUC-SP) prevê o uso do Google Colab nos projetos de Programação do Ensino Médio, e Python no Colab foi uma das ferramentas da formação da CAPELA na Expotech 2025. Há indício, em comunicado de março de 2026, de mudança na oferta de Programação na 3ª série; a unidade exata do 2º bimestre de 2026 não pôde ser confirmada em fonte pública.',
-    'conferir' => 'confirmar no escopo-sequência 2026 a oferta de Programação e a unidade do 2º bimestre da 3ª série',
 
     'visao_geral' => [
         'plataforma' => 'No Google Colab, o código fica em células que rodam uma de cada vez (botão ▶ ou Shift+Enter). O que uma célula cria (variáveis, funções) fica disponível para as células seguintes. É uma forma prática de testar cada função separadamente.',

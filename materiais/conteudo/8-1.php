@@ -6,7 +6,6 @@ return [
     'ambiente' => 'StartLab (blocos no estilo Scratch)',
     'unidade' => '“Listas: lógica e magia na programação”.',
     'base' => 'Unidade “Listas” indicada para a avaliação bimestral do 8º ano no 1º bimestre de 2025 (comunicado da SEDUC-SP sobre a avaliação de unidade da Start by Alura), com o tema “lógica e magia na programação”. Usamos a sequência mais recente encontrada (2025); a de 2026 não está disponível publicamente.',
-    'conferir' => 'confirmar no escopo-sequência 2026 a unidade do 1º bimestre do 8º ano',
 
     'visao_geral' => [
         'plataforma' => 'Na Start, os alunos criam listas no StartLab, adicionam e removem itens, sorteiam elementos e percorrem a lista item por item. As aulas usam o tema de magia (feitiços, poções, ingredientes) para dar sentido às operações com listas.',

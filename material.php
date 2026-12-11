@@ -74,7 +74,6 @@ require __DIR__ . '/includes/header.php';
         <div class="guia-base">
             <p><strong>Unidade de referência na plataforma:</strong> <?= materiais_fmt($guia['unidade']) ?></p>
             <p><strong>Base deste guia:</strong> <?= materiais_fmt($guia['base']) ?></p>
-            <p><?= preencher($guia['conferir']) ?></p>
         </div>
 
         <div class="btn-row no-print">

@@ -6,7 +6,6 @@ return [
     'ambiente' => 'StartLab (blocos no estilo Scratch)',
     'unidade' => 'Continuação da trilha de lógica de programação em blocos do 6º ano: entrada de dados (`pergunte e espere`), variáveis e condicionais.',
     'base' => 'Progressão da trilha de lógica do 6º ano observada em materiais públicos de 2025 (unidade “Lógica de programação: exploração criativa” no 1º bimestre e projetos de jogos de adivinhação, como “Palavra Secreta”, em turmas públicas de professores da rede no Scratch). A distribuição exata por bimestre em 2026 não pôde ser confirmada.',
-    'conferir' => 'confirmar no escopo-sequência 2026 a unidade e o projeto do 2º bimestre do 6º ano',
 
     'visao_geral' => [
         'plataforma' => 'Os alunos continuam no StartLab, agora criando programas interativos: o personagem faz perguntas, a pessoa digita a resposta e o programa reage de formas diferentes. As aulas introduzem variáveis para contar pontos e tentativas e terminam com um jogo de adivinhação.',

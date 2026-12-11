@@ -76,7 +76,15 @@ const ROTULOS_STATUS = [
 $stats = materiais_estatisticas();
 $guias = materiais_todos();
 
-// Fotos da formação na Expotech: basta colocar os arquivos em img/expotech/.
+// Fotos da formação na Expotech (só professores e equipe, sem alunos), em img/expotech/.
+// Descrição de cada foto para o texto alternativo; arquivos novos usam a descrição genérica.
+const FOTOS_EXPOTECH = [
+    'expotech-1.jpg' => ['Equipe da CAPELA e professores participantes reunidos para uma foto de grupo na sala da formação', ''],
+    'expotech-2.jpg' => ['Professores nos computadores durante a formação, com integrantes da CAPELA acompanhando a atividade', ''],
+    'expotech-3.jpg' => ['Integrantes da CAPELA conversando com participantes da formação', 'foto-esquerda'],
+    'expotech-4.jpg' => ['Tela com o slide “Tecnologia e Inovação” apresentado na formação, com os logotipos do IFSP e da Secretaria da Educação', ''],
+    'expotech-5.jpg' => ['Selfie da equipe da CAPELA com os professores participantes da formação', ''],
+];
 $fotosExpotech = array_values(array_filter(
     glob(__DIR__ . '/img/expotech/*') ?: [],
     function ($arquivo) {
@@ -84,7 +92,7 @@ $fotosExpotech = array_values(array_filter(
     }
 ));
 sort($fotosExpotech);
-$fotosExpotech = array_slice($fotosExpotech, 0, 4);
+$fotosExpotech = array_slice($fotosExpotech, 0, 5);
 
 require __DIR__ . '/includes/header.php';
 ?>
@@ -286,10 +294,13 @@ require __DIR__ . '/includes/header.php';
         <div class="galeria-bloco">
             <h3 class="galeria-titulo">Fotos da formação</h3>
             <?php if ($fotosExpotech): ?>
-                <div class="galeria">
-                    <?php foreach ($fotosExpotech as $i => $arquivo): ?>
+                <div class="galeria<?= count($fotosExpotech) === 5 ? ' galeria-destaque' : '' ?>">
+                    <?php foreach ($fotosExpotech as $i => $arquivo):
+                        $nomeFoto = basename($arquivo);
+                        [$altFoto, $classeFoto] = FOTOS_EXPOTECH[$nomeFoto] ?? ['Formação de professores conduzida pela CAPELA na Expotech, em 01/10/2025 (foto ' . ($i + 1) . ' de ' . count($fotosExpotech) . ')', ''];
+                    ?>
                         <figure>
-                            <img src="img/expotech/<?= e(rawurlencode(basename($arquivo))) ?>" alt="Formação de professores conduzida pela CAPELA na Expotech, em 01/10/2025 (foto <?= $i + 1 ?> de <?= count($fotosExpotech) ?>)" loading="lazy">
+                            <img src="img/expotech/<?= e(rawurlencode($nomeFoto)) ?>" alt="<?= e($altFoto) ?>"<?= $classeFoto !== '' ? ' class="' . e($classeFoto) . '"' : '' ?> loading="lazy">
                         </figure>
                     <?php endforeach; ?>
                 </div>

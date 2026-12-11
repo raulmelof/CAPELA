@@ -6,7 +6,6 @@ return [
     'ambiente' => 'Editor on-line do p5.js (editor.p5js.org) ou o ambiente indicado na plataforma',
     'unidade' => 'Continuação de JavaScript com p5.js: variáveis, animação, interação e condicionais.',
     'base' => 'Sequência pensada como continuação do 1º bimestre, em linha com a orientação da rede de que os estudantes do Ensino Médio produzam projetos artísticos e jogos em JavaScript (Guia de Apoio ao Planejamento Escolar 2025, SEDUC-SP). A sequência exata de 2026 não pôde ser confirmada em fonte pública.',
-    'conferir' => 'confirmar no escopo-sequência 2026 se há Programação na 1ª série e qual é a unidade do 2º bimestre',
 
     'visao_geral' => [
         'plataforma' => 'No p5.js, a função `draw()` se repete cerca de 60 vezes por segundo. Se uma variável muda um pouquinho a cada repetição, a forma se move: é assim que nasce a animação. O mouse e o teclado deixam o desenho interativo.',

@@ -6,7 +6,6 @@ return [
     'ambiente' => 'StartLab (blocos no estilo Scratch)',
     'unidade' => '“Lógica de programação: desenvolvendo a missão labirinto”.',
     'base' => 'Turma pública de professor da rede no Scratch identificada como “Lógica de programação: desenvolvendo a missão labirinto, 7º ano, 1º trimestre”, e tema da avaliação bimestral do 7º ano (“missão labirinto”). Usamos a sequência mais recente encontrada (2025); a de 2026 não está disponível publicamente.',
-    'conferir' => 'confirmar no escopo-sequência 2026 a unidade do 1º bimestre do 7º ano',
 
     'visao_geral' => [
         'plataforma' => 'Na Start by Alura, as aulas da unidade levam o aluno a montar o jogo por partes: primeiro o movimento do personagem, depois as paredes, a chegada e, por fim, regras como vidas e tempo. Cada parte é testada no StartLab antes de seguir para a próxima.',

@@ -6,7 +6,6 @@ return [
     'ambiente' => 'Console do navegador, editor on-line do p5.js, VS Code com Node.js ou o ambiente indicado na plataforma',
     'unidade' => 'Listas: criação, acesso por posição, inclusão e retirada de itens, percurso e busca, aplicadas a um jogo de cartas.',
     'base' => 'Listas aplicadas a um jogo de cartas aparecem em projetos públicos de professores da rede para a 3ª série (feitos em blocos). Este guia leva o mesmo tema para JavaScript, linguagem prevista para o Ensino Médio no Guia de Apoio ao Planejamento Escolar 2025 (SEDUC-SP). Há indício, em comunicado de março de 2026, de mudança na oferta de Programação na 3ª série; a unidade exata do 1º bimestre de 2026 não pôde ser confirmada em fonte pública.',
-    'conferir' => 'confirmar no escopo-sequência 2026 a oferta de Programação e a unidade do 1º bimestre da 3ª série',
 
     'visao_geral' => [
         'plataforma' => 'Os programas desta unidade rodam no console: não há desenho, e sim mensagens com `console.log`. O foco é a estrutura de dados: guardar muitas informações numa lista e manipulá-la com laços e métodos.',

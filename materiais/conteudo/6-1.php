@@ -6,7 +6,6 @@ return [
     'ambiente' => 'StartLab (blocos no estilo Scratch)',
     'unidade' => '“Introdução à computação: iniciando meus estudos” (uso do mouse, do teclado e do StartLab) e “Lógica de programação: exploração criativa”.',
     'base' => '“Lógica de programação: exploração criativa” foi a unidade avaliada no 1º bimestre de 2025 no 6º ano (comunicado da SEDUC-SP sobre a avaliação de unidade da Start by Alura). Slides públicos de “Introdução à computação” aparecem marcados como 1º bimestre dos Anos Finais. Usamos a sequência mais recente encontrada (2025), porque a de 2026 não está disponível publicamente.',
-    'conferir' => 'confirmar no escopo-sequência 2026 a unidade do 1º bimestre do 6º ano',
 
     'visao_geral' => [
         'plataforma' => 'Na plataforma Start by Alura, os alunos seguem as aulas em sequência: praticam o uso do mouse e do teclado e montam programas encaixando blocos no StartLab, um ambiente de programação visual parecido com o Scratch. As aulas costumam terminar com um pequeno desafio salvo na plataforma, que vira parte do projeto do bimestre.',

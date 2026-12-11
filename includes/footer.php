@@ -25,7 +25,7 @@
             <div class="footer-info">
                 <h2 class="footer-title">Projeto de Extensão</h2>
                 <p>Projeto de Extensão · Engenharia da Computação · IFSP Câmpus Guarulhos</p>
-                <p>E-mail: <?= preencher('e-mail do grupo') ?></p>
+                <p>E-mail: <a href="mailto:<?= e(EMAIL_GRUPO) ?>"><?= e(EMAIL_GRUPO) ?></a></p>
             </div>
         </div>
         <div class="container footer-bottom">

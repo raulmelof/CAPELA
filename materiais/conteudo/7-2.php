@@ -6,7 +6,6 @@ return [
     'ambiente' => 'StartLab (blocos no estilo Scratch)',
     'unidade' => 'Continuação da trilha de jogos em blocos do 7º ano: variáveis compartilhadas, mensagens (`transmita` / `quando eu receber`) e aleatoriedade.',
     'base' => 'Progressão da trilha de lógica para jogos do 7º ano a partir da unidade “missão labirinto” (1º bimestre de 2025) e de projetos de jogos em turmas públicas de professores da rede no Scratch. A distribuição exata por bimestre em 2026 não pôde ser confirmada.',
-    'conferir' => 'confirmar no escopo-sequência 2026 a unidade e o projeto do 2º bimestre do 7º ano',
 
     'visao_geral' => [
         'plataforma' => 'Os alunos seguem as aulas da Start e montam, no StartLab, um jogo com três partes que trabalham juntas: o palco (regras gerais), o objeto que cai e a cesta do jogador. As aulas mostram como um ator avisa os outros que algo aconteceu.',

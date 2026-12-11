@@ -9,7 +9,6 @@ Campos de cada guia:
 - `titulo`, `resumo`, `ambiente`
 - `unidade`: unidade/curso de referência na plataforma
 - `base`: de onde veio o mapeamento do bimestre (fonte e ano)
-- `conferir`: o que falta confirmar (vira uma marca `[PREENCHER: ...]`)
 - `visao_geral`: `plataforma`, `conceitos` (lista) e `projeto`
 - `conceitos`: lista de `nome`, `explicacao`, `analogia`
 - `atividades`: lista de `titulo`, `objetivo`, `enunciado`, `passos`, `tipo_codigo`

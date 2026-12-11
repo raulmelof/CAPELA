@@ -6,7 +6,6 @@ return [
     'ambiente' => 'Editor on-line do p5.js (editor.p5js.org), VS Code ou o ambiente indicado na plataforma',
     'unidade' => 'Desenvolvimento de jogos com JavaScript e p5.js: movimento, colisão e estado do jogo.',
     'base' => 'Jogos em JavaScript estão previstos para o Ensino Médio no Guia de Apoio ao Planejamento Escolar 2025 (SEDUC-SP), e projetos de jogo “estilo Pong” aparecem em turmas públicas de professores da rede. A unidade exata do 2º bimestre de 2026 não pôde ser confirmada em fonte pública.',
-    'conferir' => 'confirmar no escopo-sequência 2026 a unidade do 2º bimestre da 2ª série',
 
     'visao_geral' => [
         'plataforma' => 'O jogo é construído em camadas: primeiro a bola, depois a raquete, depois a colisão e, por fim, o placar. A cada camada o jogo funciona um pouco mais, o que ajuda a testar e a encontrar erros.',
