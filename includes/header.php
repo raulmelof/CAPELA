@@ -4,7 +4,8 @@
  *   $pagina    chave da página atual em MENU_PRINCIPAL (destaca o item do menu)
  *   $titulo    título da página (sem o sufixo " | CAPELA")
  *   $descricao meta description / Open Graph
- * Opcionais: $canonico (caminho relativo, ex.: "material.php?serie=6&bim=1"), $ogTipo, $classeBody.
+ * Opcionais: $canonico (caminho relativo, ex.: "material.php?serie=6&bim=1"), $ogTipo, $classeBody,
+ *   $menuAtual ('page' por padrão; use 'true' quando a página é uma subpágina da seção do menu).
  * Este arquivo abre <main id="conteudo">; includes/footer.php fecha.
  */
 require_once __DIR__ . '/config.php';
@@ -15,6 +16,7 @@ $descricao  = $descricao ?? 'CAPELA: startup acadêmica de Engenharia da Computa
 $canonico   = $canonico ?? basename($_SERVER['SCRIPT_NAME'] ?? 'index.php');
 $ogTipo     = $ogTipo ?? 'website';
 $classeBody = $classeBody ?? '';
+$menuAtual  = ($menuAtual ?? 'page') === 'true' ? 'true' : 'page';
 $tituloCompleto = ($pagina === 'inicio') ? 'CAPELA | Engenharia da Computação · IFSP Guarulhos' : $titulo . ' | CAPELA';
 $urlCanonica = SITE_URL . ($canonico === 'index.php' ? '' : $canonico);
 ?>
@@ -68,7 +70,7 @@ $urlCanonica = SITE_URL . ($canonico === 'index.php' ? '' : $canonico);
                 </button>
                 <ul>
                     <?php foreach (MENU_PRINCIPAL as $chave => [$rotulo, $arquivo]): ?>
-                        <li><a href="<?= e($arquivo) ?>" <?= $chave === $pagina ? 'aria-current="page"' : '' ?>><?= e($rotulo) ?></a></li>
+                        <li><a href="<?= e($arquivo) ?>" <?= $chave === $pagina ? 'aria-current="' . $menuAtual . '"' : '' ?>><?= e($rotulo) ?></a></li>
                     <?php endforeach; ?>
                 </ul>
             </nav>

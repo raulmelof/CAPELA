@@ -34,6 +34,7 @@ $descricao = 'Guia de apoio ao professor (' . $s['componente'] . ', ' . $s['nome
 $canonico = materiais_url($guia['serie_chave'], (string) $bim);
 $ogTipo = 'article';
 $classeBody = 'pagina-guia';
+$menuAtual = 'true'; // o item "Materiais" é a seção; a página atual é o guia (marcado no breadcrumb)
 
 $outroBim = $bim === 1 ? '2' : '1';
 $secoes = [

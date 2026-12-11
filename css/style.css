@@ -432,7 +432,7 @@ a.glass-card {
     color: var(--text-main);
 }
 
-.site-nav a[aria-current="page"] {
+.site-nav a[aria-current] {
     background: rgba(242, 107, 33, 0.16);
     color: var(--accent-orange);
     box-shadow: inset 0 0 0 1px rgba(242, 107, 33, 0.5);
@@ -451,6 +451,22 @@ a.glass-card {
     .site-nav a {
         padding: 6px 8px;
         font-size: 0.84rem;
+    }
+}
+
+/* Entre 768px e 900px os 8 itens do menu cabem numa linha só sem o nome ao lado do logo. */
+@media (max-width: 899.98px) and (min-width: 768px) {
+    .brand span {
+        display: none;
+    }
+
+    .site-nav ul {
+        gap: 0;
+    }
+
+    .site-nav a {
+        padding: 6px 6px;
+        font-size: 0.8rem;
     }
 }
 
@@ -1541,18 +1557,18 @@ code {
     border-color: var(--accent-orange);
 }
 
-.passos {
+.metodo-passos {
     list-style: none;
     counter-reset: passo;
 }
 
-.passos li {
+.metodo-passos li {
     counter-increment: passo;
     position: relative;
     padding-top: 64px;
 }
 
-.passos li::before {
+.metodo-passos li::before {
     content: counter(passo);
     position: absolute;
     top: 22px;
@@ -1567,12 +1583,12 @@ code {
     font-weight: 800;
 }
 
-.passos h3 {
+.metodo-passos h3 {
     font-size: 1.1rem;
     margin-bottom: 8px;
 }
 
-.passos p {
+.metodo-passos p {
     color: var(--text-muted);
 }
 

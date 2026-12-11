@@ -8,7 +8,7 @@ const SITE_URL  = 'https://capela.extencom.gru.br/';
 const SITE_NOME = 'CAPELA';
 
 /** Versão dos arquivos estáticos (muda o endereço do CSS/JS e evita cache antigo após publicar). */
-const ASSET_VERSAO = '2026121006';
+const ASSET_VERSAO = '2026121009';
 
 /** Menu principal: chave da página => [rótulo, arquivo]. A ordem aqui é a ordem do menu. */
 const MENU_PRINCIPAL = [

@@ -143,7 +143,7 @@ require __DIR__ . '/includes/header.php';
                 <h2 id="h-como">Como trabalhamos</h2>
                 <p>Um método de equipe ágil aplicado a um projeto de extensão.</p>
             </div>
-            <ol class="passos grid-4">
+            <ol class="metodo-passos grid-4">
                 <li class="glass-card">
                     <h3>Scrum adaptado</h3>
                     <p>Sprints mensais, com papéis definidos (Scrum Master e suplente) e revisão das entregas ao fim de cada ciclo.</p>
