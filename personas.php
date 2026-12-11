@@ -30,14 +30,16 @@ require __DIR__ . '/includes/header.php';
                     </ul>
 
                     <h3 class="section-title">Responsabilidades no Projeto</h3>
-                    <ul class="tags">
-                        <?php foreach ($p['responsabilidades'] as $r): ?><li class="tag"><?= e($r) ?></li><?php endforeach; ?>
+                    <ul class="lista-simples">
+                        <?php foreach ($p['responsabilidades'] as $r): ?><li><?= e($r) ?></li><?php endforeach; ?>
                     </ul>
 
                     <h3 class="section-title">Ferramentas e Tecnologias</h3>
                     <ul class="tags">
                         <?php foreach ($p['ferramentas'] as $f): ?><li class="tag"><?= e($f) ?></li><?php endforeach; ?>
                     </ul>
+
+                    <p class="persona-links"><a class="link-arrow" href="swot.php#integrante-<?= e($p['id']) ?>">Ver análise SWOT e soft skills →</a></p>
                 </div>
             </article>
         <?php endforeach; ?>

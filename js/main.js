@@ -47,7 +47,7 @@
     document.querySelectorAll('[role="tablist"]').forEach(function (lista) {
         var abas = Array.prototype.slice.call(lista.querySelectorAll('[role="tab"]'));
 
-        function ativar(aba, focar) {
+        function ativar(aba, focar, atualizarEndereco) {
             abas.forEach(function (a) {
                 var ativa = a === aba;
                 a.setAttribute('aria-selected', ativa ? 'true' : 'false');
@@ -56,36 +56,46 @@
                 if (painel) painel.hidden = !ativa;
             });
             if (focar) aba.focus();
-            if (aba.dataset.hash && history.replaceState) {
+            if (atualizarEndereco && aba.dataset.hash && history.replaceState) {
                 history.replaceState(null, '', '#' + aba.dataset.hash);
             }
         }
 
         abas.forEach(function (aba, i) {
-            aba.addEventListener('click', function () { ativar(aba, false); });
+            aba.addEventListener('click', function () { ativar(aba, false, true); });
             aba.addEventListener('keydown', function (ev) {
                 var alvo = null;
                 if (ev.key === 'ArrowRight') alvo = abas[(i + 1) % abas.length];
                 if (ev.key === 'ArrowLeft') alvo = abas[(i - 1 + abas.length) % abas.length];
                 if (ev.key === 'Home') alvo = abas[0];
                 if (ev.key === 'End') alvo = abas[abas.length - 1];
-                if (alvo) { ev.preventDefault(); ativar(alvo, true); }
+                if (alvo) { ev.preventDefault(); ativar(alvo, true, true); }
             });
         });
 
-        /* Abre a aba indicada no endereço (#integrantes ou #integrante-xyz). */
-        var hash = window.location.hash.replace('#', '');
+        /* Estado inicial: a aba indicada no endereço (#integrantes ou #integrante-xyz)
+           ou a marcada com aria-selected="true". Sem JavaScript, todos os painéis ficam visíveis. */
+        var hash = decodeURIComponent(window.location.hash.replace('#', ''));
+        var inicial = null;
+        var alvoEl = hash ? document.getElementById(hash) : null;
         if (hash) {
-            var porHash = abas.filter(function (a) { return a.dataset.hash === hash; })[0];
-            var alvoEl = document.getElementById(hash);
-            if (!porHash && alvoEl) {
+            inicial = abas.filter(function (a) { return a.dataset.hash === hash; })[0] || null;
+            if (!inicial && alvoEl) {
                 var painel = alvoEl.closest('[role="tabpanel"]');
-                if (painel) porHash = abas.filter(function (a) { return a.getAttribute('aria-controls') === painel.id; })[0];
+                if (painel) inicial = abas.filter(function (a) { return a.getAttribute('aria-controls') === painel.id; })[0] || null;
             }
-            if (porHash) {
-                ativar(porHash, false);
-                if (alvoEl && alvoEl.getAttribute('role') !== 'tabpanel') alvoEl.scrollIntoView();
+        }
+        if (inicial) {
+            ativar(inicial, false, false);
+            if (alvoEl && alvoEl.getAttribute('role') !== 'tabpanel') {
+                /* O alvo estava escondido quando o navegador tentou rolar até ele:
+                   rola de novo, sem animação, depois que a página termina de carregar. */
+                var rolar = function () { alvoEl.scrollIntoView({ block: 'start', behavior: 'instant' }); };
+                if (document.readyState === 'complete') rolar();
+                else window.addEventListener('load', rolar);
             }
+        } else {
+            ativar(abas.filter(function (a) { return a.getAttribute('aria-selected') === 'true'; })[0] || abas[0], false, false);
         }
     });
 
