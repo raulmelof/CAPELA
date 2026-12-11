@@ -1787,6 +1787,65 @@ code {
     }
 }
 
+/* ---------- 14. Demandante (demandante.php) ---------- */
+.demandante-hero {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.demandante-hero .lead {
+    margin-bottom: 26px;
+}
+
+.demandante-imagem img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: var(--radius);
+    border: 1px solid var(--glass-border);
+}
+
+.imagem-pendente {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 4 / 3;
+    padding: 24px;
+    text-align: center;
+    border-radius: var(--radius);
+    border: 1px dashed var(--glass-border);
+    background: var(--glass-bg);
+}
+
+.combinados h3,
+.card-continue h3 {
+    font-size: 1.1rem;
+    margin-bottom: 8px;
+}
+
+.combinados p,
+.card-continue p {
+    color: var(--text-muted);
+}
+
+.card-continue .link-arrow {
+    display: inline-block;
+    margin-top: 14px;
+    color: var(--accent-orange);
+}
+
+.local-info p + p {
+    margin-top: 8px;
+}
+
+@media (max-width: 899.98px) {
+    .demandante-hero {
+        grid-template-columns: 1fr;
+    }
+}
+
 /* ---------- Impressão (guias em PDF pelo navegador; manter por último) ---------- */
 @media print {
     @page {
